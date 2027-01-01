@@ -25,7 +25,7 @@ export default function App() {
           <h2 className="text-4xl md:text-5xl font-extrabold mb-4">Godwin Acheampong</h2>
           <p className="text-xl md:text-2xl font-semibold mb-3">AI Project Lead & Engineer</p>
           <p className="text-lg md:text-xl mb-8 leading-relaxed max-w-2xl mx-auto">
-            I help regulated organisations take AI from idea to responsible production.
+            I help organisations take AI from idea to responsible production.
           </p>
           <a
             href="#contact"
@@ -41,7 +41,7 @@ export default function App() {
         <h3 className="text-3xl font-bold mb-6">About Me</h3>
         <p className="text-lg leading-relaxed">
           I lead and implement AI projects, from first idea to a working solution that people use every day.
-          I combine hands-on engineering with project leadership, so strategy, technology and adoption stay connected.
+          I combine hands-on engineering with project leadership. Strategy, technology and adoption stay connected.
         </p>
         <p className="text-lg leading-relaxed mt-4">
           I work with RAG, AI agents and MLOps, and bring management, engineers, legal and security together
@@ -114,20 +114,6 @@ export default function App() {
             <h4 className="text-xl font-semibold">Bachelor's Degree, Management in the Digital Age</h4>
             <p className="text-gray-600 mt-2">University of Amsterdam<br />Thesis: 'Role and importance of renewable energy in China’s economy'<br />Minor in Data Science and Artificial Intelligence</p>
           </div>
-        </div>
-      </section>
-
-      {/* Certifications Section */}
-      <section id="certifications" className="pb-20 max-w-5xl mx-auto px-6">
-        <h3 className="text-3xl font-bold mb-6 text-center">Certifications</h3>
-        <div className="bg-white rounded-2xl shadow p-6">
-          <ul className="list-disc list-inside space-y-2 text-gray-600">
-            <li>Databricks Certified Machine Learning Engineer Associate</li>
-            <li>Machine Learning, Stanford University</li>
-            <li>Microsoft Azure AI Fundamentals</li>
-            <li>Microsoft Azure Fundamentals</li>
-            <li>AWS Certified Cloud Practitioner</li>
-          </ul>
         </div>
       </section>
 
