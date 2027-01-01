@@ -3,9 +3,9 @@ export default function App() {
     <div className="min-h-screen bg-gray-50 text-gray-800">
       {/* Header */}
       <header className="bg-white shadow-md sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex flex-col sm:flex-row gap-2 justify-between items-center">
           <h1 className="text-xl font-bold tracking-tight">Godwin Acheampong</h1>
-          <nav className="space-x-6">
+          <nav className="flex gap-4 sm:gap-6 text-sm sm:text-base">
             <a href="#about" className="hover:text-blue-600">About</a>
             <a href="#experience" className="hover:text-blue-600">Experience</a>
             <a href="#education" className="hover:text-blue-600">Education</a>
@@ -40,12 +40,12 @@ export default function App() {
       <section id="about" className="py-20 max-w-5xl mx-auto px-6 text-center">
         <h3 className="text-3xl font-bold mb-6">About Me</h3>
         <p className="text-lg leading-relaxed">
-          I lead AI projects in organisations where trust, privacy and regulation matter. My experience covers three sides of AI:
-          building it as an engineer, assessing it at the Dutch financial regulator (AFM), and leading its implementation in local government.
+          I lead and implement AI projects, from first idea to a working solution that people use every day.
+          I combine hands-on engineering with project leadership, so strategy, technology and adoption stay connected.
         </p>
         <p className="text-lg leading-relaxed mt-4">
-          I work with RAG, AI agents and MLOps, and translate the EU AI Act and GDPR into practical choices. I bring management,
-          engineers, legal and security together to deliver AI that people can use and trust.
+          I work with RAG, AI agents and MLOps, and bring management, engineers, legal and security together
+          to deliver AI that is practical, responsible and built to last.
         </p>
       </section>
 
@@ -56,27 +56,22 @@ export default function App() {
           <div className="grid gap-8 md:grid-cols-2">
             <div className="bg-white p-6 rounded-2xl shadow">
               <h4 className="font-semibold text-xl">AI Project Lead / AI Engineer</h4>
-              <p className="text-sm text-gray-500 mt-1">Gemeente Den Bosch | Oct 2026 – present</p>
               <p className="text-gray-600 mt-2">Leading AI projects from first idea to implementation. I develop RAG solutions that give employees reliable access to internal knowledge, and work with privacy, security and legal specialists on responsible use.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
               <h4 className="font-semibold text-xl">AI Project Lead / AI Supervisor</h4>
-              <p className="text-sm text-gray-500 mt-1">AFM | Mar 2025 – Sep 2026</p>
               <p className="text-gray-600 mt-2">Coordinated AI initiatives and assessed AI applications for governance, privacy, security, transparency and reliability. Translated the EU AI Act into practical guidelines and risk controls, and advised senior stakeholders.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
               <h4 className="font-semibold text-xl">AI Engineer</h4>
-              <p className="text-sm text-gray-500 mt-1">Budget Thuis | Sep 2023 – Feb 2025</p>
               <p className="text-gray-600 mt-2">Built AI agents, RAG solutions and automated workflows with Python, LLMs and n8n. Set up MLOps foundations with MLflow, Airflow and GitHub Actions, and guided projects from proof of concept to production.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
               <h4 className="font-semibold text-xl">Synthetic Data Expert – Fair AI</h4>
-              <p className="text-sm text-gray-500 mt-1">Algorithm Audit | Jan 2024 – Jul 2024, freelance</p>
               <p className="text-gray-600 mt-2">Carried out a case study for DUO, the Dutch education agency, showing the potential of synthetic data to strengthen privacy and reduce bias.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
               <h4 className="font-semibold text-xl">Data Scientist</h4>
-              <p className="text-sm text-gray-500 mt-1">Hipper | Oct 2021 – Jun 2023</p>
               <p className="text-gray-600 mt-2">Developed image classification, NLP and predictive models with TensorFlow, PyTorch and PySpark. Optimised models for efficient deployment using pruning, quantization and ONNX.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
@@ -91,7 +86,7 @@ export default function App() {
       <section id="companies" className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-6 text-center">
           <h3 className="text-3xl font-bold mb-12">Companies I’ve Worked With</h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8 items-center">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 items-center">
             {/* Replace these logo file names with your own */}
             <img src="/logos/company1.png" alt="Company 1" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
             <img src="/logos/company2.png" alt="Company 2" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
@@ -101,6 +96,7 @@ export default function App() {
             <img src="/logos/company6.png" alt="Company 6" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
             <img src="/logos/company7.png" alt="Company 7" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
             <img src="/logos/company8.png" alt="Company 8" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company9.png" alt="Gemeente 's-Hertogenbosch" className="h-12 mx-auto grayscale hover:grayscale-0 transition col-span-2 sm:col-span-1" />
           </div>
         </div>
       </section>
@@ -111,11 +107,11 @@ export default function App() {
         <h3 className="text-3xl font-bold mb-6 text-center">Education</h3>
         <div className="space-y-6">
           <div className="bg-white rounded-2xl shadow p-6">
-            <h4 className="text-xl font-semibold">Master's Degree, Information Studies | Cum Laude</h4>
+            <h4 className="text-xl font-semibold">Master's Degree, Data Science | Cum Laude</h4>
             <p className="text-gray-600 mt-2">University of Amsterdam<br />Thesis: 'The effect of road artefacts on deer-vehicle collisions'</p>
           </div>
           <div className="bg-white rounded-2xl shadow p-6">
-            <h4 className="text-xl font-semibold">Bachelor's Degree, Business Administration</h4>
+            <h4 className="text-xl font-semibold">Bachelor's Degree, Management in the Digital Age</h4>
             <p className="text-gray-600 mt-2">University of Amsterdam<br />Thesis: 'Role and importance of renewable energy in China’s economy'<br />Minor in Data Science and Artificial Intelligence</p>
           </div>
         </div>
@@ -126,11 +122,11 @@ export default function App() {
         <h3 className="text-3xl font-bold mb-6 text-center">Certifications</h3>
         <div className="bg-white rounded-2xl shadow p-6">
           <ul className="list-disc list-inside space-y-2 text-gray-600">
-            <li>Databricks Certified Machine Learning Engineer Associate (2026)</li>
-            <li>Machine Learning, Stanford University (2023)</li>
-            <li>Microsoft Azure AI Fundamentals (2023)</li>
-            <li>Microsoft Azure Fundamentals (2023)</li>
-            <li>AWS Certified Cloud Practitioner (2021)</li>
+            <li>Databricks Certified Machine Learning Engineer Associate</li>
+            <li>Machine Learning, Stanford University</li>
+            <li>Microsoft Azure AI Fundamentals</li>
+            <li>Microsoft Azure Fundamentals</li>
+            <li>AWS Certified Cloud Practitioner</li>
           </ul>
         </div>
       </section>
