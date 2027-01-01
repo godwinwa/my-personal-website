@@ -63,12 +63,12 @@ export default function App() {
       <section id="about" className="py-20 max-w-5xl mx-auto px-6 text-center">
         <h3 className="text-3xl font-bold mb-6">About Me</h3>
         <p className="text-lg leading-relaxed">
-          I lead and implement AI projects, from first idea to a working solution that people use every day.
-          I combine hands-on engineering with project leadership. Strategy, technology and adoption stay connected.
+          I lead the team that turns AI ambitions into working solutions. I set the roadmap, decide what we build first,
+          and take final responsibility for getting AI implemented and used.
         </p>
         <p className="text-lg leading-relaxed mt-4">
-          I work with RAG, AI agents and MLOps, and bring management, engineers, legal and security together
-          to deliver AI that is practical, responsible and built to last.
+          I know AI from three sides: I have built it as an engineer, assessed its use in the financial sector,
+          and now lead its implementation in local government. That helps me make choices that work for users, management and regulators alike.
         </p>
       </section>
 
@@ -78,26 +78,32 @@ export default function App() {
           <h3 className="text-3xl font-bold mb-12 text-center">Experience</h3>
           <div className="grid gap-8 md:grid-cols-2">
             <div className="bg-white p-6 rounded-2xl shadow">
+              <span className="inline-block bg-blue-50 text-blue-700 text-sm font-medium rounded-full px-3 py-1 mb-3">Local government</span>
               <h4 className="font-semibold text-xl">AI Project Lead</h4>
-              <p className="text-gray-600 mt-2">Leading AI projects from first idea to implementation. I develop RAG solutions that give employees reliable access to internal knowledge, and work with privacy, security and legal specialists on responsible use.</p>
+              <p className="text-gray-600 mt-2">I lead the AI team, decide the roadmap and carry main responsibility for AI implementation. Under my lead, we implemented an open-source AI infrastructure based on GovChat-NL, intended for 2,500 employees.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
+              <span className="inline-block bg-blue-50 text-blue-700 text-sm font-medium rounded-full px-3 py-1 mb-3">Financial sector</span>
               <h4 className="font-semibold text-xl">AI Supervisor</h4>
-              <p className="text-gray-600 mt-2">Coordinated AI initiatives and assessed AI applications for governance, privacy, security, transparency and reliability. Translated the EU AI Act into practical guidelines and risk controls, and advised senior stakeholders.</p>
+              <p className="text-gray-600 mt-2">Assessed the use of AI in the financial sector, with a focus on governance, privacy, transparency and reliability. Translated the EU AI Act into practical guidelines and advised senior stakeholders.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
+              <span className="inline-block bg-blue-50 text-blue-700 text-sm font-medium rounded-full px-3 py-1 mb-3">Energy</span>
               <h4 className="font-semibold text-xl">AI Engineer</h4>
-              <p className="text-gray-600 mt-2">Built AI agents, RAG solutions and automated workflows with Python, LLMs and n8n. Set up MLOps foundations with MLflow, Airflow and GitHub Actions, and guided projects from proof of concept to production.</p>
+              <p className="text-gray-600 mt-2">Responsible for the data and AI behind energy sourcing. I professionalised the infrastructure, making the process faster, more accurate and data-driven. Also built AI agents, RAG solutions and automated workflows.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
+              <span className="inline-block bg-blue-50 text-blue-700 text-sm font-medium rounded-full px-3 py-1 mb-3">Public sector</span>
               <h4 className="font-semibold text-xl">Synthetic Data Expert – Fair AI</h4>
               <p className="text-gray-600 mt-2">Carried out a case study for DUO, the Dutch education agency, showing the potential of synthetic data to strengthen privacy and reduce bias.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
+              <span className="inline-block bg-blue-50 text-blue-700 text-sm font-medium rounded-full px-3 py-1 mb-3">Consumer insights</span>
               <h4 className="font-semibold text-xl">Data Scientist</h4>
               <p className="text-gray-600 mt-2">Developed image classification, NLP and predictive models with TensorFlow, PyTorch and PySpark. Optimised models for efficient deployment using pruning, quantization and ONNX.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
+              <span className="inline-block bg-blue-50 text-blue-700 text-sm font-medium rounded-full px-3 py-1 mb-3">Consulting and training</span>
               <h4 className="font-semibold text-xl">Data Consultant & Technology Trainer</h4>
               <p className="text-gray-600 mt-2">Advised organisations on data strategy, cloud platforms and analytics. Designed and delivered hands-on training in Python, Power Automate and data science.</p>
             </div>
