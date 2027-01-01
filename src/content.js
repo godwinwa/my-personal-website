@@ -18,7 +18,7 @@ export const content = {
     aboutTitle: "Over mij",
     about: [
       "Ik leid het team dat AI-ambities omzet in werkende oplossingen. Ik bepaal de roadmap, beslis wat we als eerste bouwen en ben eindverantwoordelijk voor de implementatie en het gebruik van AI.",
-      "Ik ken AI van drie kanten: ik heb het gebouwd als engineer, het gebruik ervan beoordeeld in de financiële sector en leid nu de implementatie bij een gemeente. Daardoor maak ik keuzes die werken voor gebruikers, management én toezichthouders.",
+      "Ik ken AI van drie kanten: ik heb het gebouwd als engineer, het gebruik ervan beoordeeld in de financiële sector en de implementatie geleid bij verschillende organisaties. Daardoor maak ik keuzes die werken voor gebruikers, management én toezichthouders.",
     ],
     experienceTitle: "Ervaring",
     jobs: [
@@ -58,7 +58,7 @@ export const content = {
     aboutTitle: "About Me",
     about: [
       "I lead the team that turns AI ambitions into working solutions. I set the roadmap, decide what we build first, and take final responsibility for getting AI implemented and used.",
-      "I know AI from three sides: I have built it as an engineer, assessed its use in the financial sector, and now lead its implementation in local government. That helps me make choices that work for users, management and regulators alike.",
+      "I know AI from three sides: I have built it as an engineer, assessed its use in the financial sector, and led its implementation at several organisations. That helps me make choices that work for users, management and regulators alike.",
     ],
     experienceTitle: "Experience",
     jobs: [
