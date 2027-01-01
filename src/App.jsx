@@ -3,9 +3,9 @@ export default function App() {
     <div className="min-h-screen bg-gray-50 text-gray-800">
       {/* Header */}
       <header className="bg-white shadow-md sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex flex-col sm:flex-row gap-2 justify-between items-center">
           <h1 className="text-xl font-bold tracking-tight">Godwin Acheampong</h1>
-          <nav className="space-x-6">
+          <nav className="flex gap-4 sm:gap-6 text-sm sm:text-base">
             <a href="#about" className="hover:text-blue-600">About</a>
             <a href="#experience" className="hover:text-blue-600">Experience</a>
             <a href="#education" className="hover:text-blue-600">Education</a>
@@ -23,8 +23,14 @@ export default function App() {
             className="w-40 h-40 mx-auto mb-6 rounded-full shadow-lg border-4 border-white object-cover"
           />
           <h2 className="text-4xl md:text-5xl font-extrabold mb-4">Godwin Acheampong</h2>
+          <p className="text-xl md:text-2xl font-semibold mb-3">AI Project Lead & Engineer</p>
+          <ul className="flex flex-wrap justify-center gap-2 mb-5 text-sm md:text-base">
+            <li className="bg-white/15 rounded-full px-4 py-1">5+ years in data and AI</li>
+            <li className="bg-white/15 rounded-full px-4 py-1">Government, finance and energy</li>
+            <li className="bg-white/15 rounded-full px-4 py-1">RAG, AI agents and MLOps</li>
+          </ul>
           <p className="text-lg md:text-xl mb-8 leading-relaxed max-w-2xl mx-auto">
-            Delivering AI solutions, data-driven innovation, and technical training.
+            I help organisations take AI from idea to responsible production.
           </p>
           <a
             href="#contact"
@@ -35,12 +41,34 @@ export default function App() {
         </div>
       </section>
 
+      {/* Companies Section */}
+      <section id="companies" className="py-14 bg-white">
+        <div className="max-w-6xl mx-auto px-6 text-center">
+          <h3 className="text-3xl font-bold mb-10">Companies I’ve Worked With</h3>
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 items-center">
+            <img src="/logos/company1.png" alt="AFM (Autoriteit Financiële Markten)" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company2.png" alt="Provincie Noord-Holland" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company3.png" alt="Budget Thuis" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company4.png" alt="European Medicines Agency" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company5.png" alt="Hiiper" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company6.png" alt="Pong" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company7.png" alt="Algorithm Audit" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company8.png" alt="Encode" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company9.png" alt="Gemeente 's-Hertogenbosch" className="h-12 mx-auto grayscale hover:grayscale-0 transition col-span-2 sm:col-span-1" />
+          </div>
+        </div>
+      </section>
+
       {/* About Section */}
       <section id="about" className="py-20 max-w-5xl mx-auto px-6 text-center">
         <h3 className="text-3xl font-bold mb-6">About Me</h3>
         <p className="text-lg leading-relaxed">
-          I’m a professional focused on leveraging AI and data to create innovative, ethical, and impactful solutions.
-          I combine hands-on data science skills with a background in training and consulting.
+          I lead and implement AI projects, from first idea to a working solution that people use every day.
+          I combine hands-on engineering with project leadership. Strategy, technology and adoption stay connected.
+        </p>
+        <p className="text-lg leading-relaxed mt-4">
+          I work with RAG, AI agents and MLOps, and bring management, engineers, legal and security together
+          to deliver AI that is practical, responsible and built to last.
         </p>
       </section>
 
@@ -50,66 +78,43 @@ export default function App() {
           <h3 className="text-3xl font-bold mb-12 text-center">Experience</h3>
           <div className="grid gap-8 md:grid-cols-2">
             <div className="bg-white p-6 rounded-2xl shadow">
-              <h4 className="font-semibold text-xl">Supervisor AI</h4>
-              <p className="text-gray-600 mt-2">Assess and supervise the deployment of AI and algorithmic systems within financial institutions to ensure transparency, 
-                fairness, and compliance. Evaluate models for robustness, bias, and regulatory alignment, while identifying systemic and operational risks.</p>
+              <h4 className="font-semibold text-xl">AI Project Lead</h4>
+              <p className="text-gray-600 mt-2">Leading AI projects from first idea to implementation. I develop RAG solutions that give employees reliable access to internal knowledge, and work with privacy, security and legal specialists on responsible use.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
-              <h4 className="font-semibold text-xl">Data Scientist</h4>
-              <p className="text-gray-600 mt-2">Delivered data-driven solutions using Python, PySpark, Airflow, MLflow, Azure and AWS, while also working with modern analytics, visualization, and cloud tools. Built scalable data pipelines, optimized machine learning models,
-                 and developed predictive systems to improve decision-making across multiple domains.</p>
+              <h4 className="font-semibold text-xl">AI Supervisor</h4>
+              <p className="text-gray-600 mt-2">Coordinated AI initiatives and assessed AI applications for governance, privacy, security, transparency and reliability. Translated the EU AI Act into practical guidelines and risk controls, and advised senior stakeholders.</p>
+            </div>
+            <div className="bg-white p-6 rounded-2xl shadow">
+              <h4 className="font-semibold text-xl">AI Engineer</h4>
+              <p className="text-gray-600 mt-2">Built AI agents, RAG solutions and automated workflows with Python, LLMs and n8n. Set up MLOps foundations with MLflow, Airflow and GitHub Actions, and guided projects from proof of concept to production.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
               <h4 className="font-semibold text-xl">Synthetic Data Expert – Fair AI</h4>
-              <p className="text-gray-600 mt-2">Completed a case study for the Dutch government (DUO) showcasing how synthetic data enhances privacy and reduces bias.</p>
+              <p className="text-gray-600 mt-2">Carried out a case study for DUO, the Dutch education agency, showing the potential of synthetic data to strengthen privacy and reduce bias.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
-              <h4 className="font-semibold text-xl">Data Consultant</h4>
-              <p className="text-gray-600 mt-2">Advised organizations on designing and implementing data strategies. Worked with cloud platforms and modern data warehouses to deliver tailored solutions in analytics,
-                 business intelligence, and workflow automation.</p>
+              <h4 className="font-semibold text-xl">Data Scientist</h4>
+              <p className="text-gray-600 mt-2">Developed image classification, NLP and predictive models with TensorFlow, PyTorch and PySpark. Optimised models for efficient deployment using pruning, quantization and ONNX.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
-              <h4 className="font-semibold text-xl">Technology Trainer</h4>
-              <p className="text-gray-600 mt-2">Delivered technical training to professionals and teams on Python, Power Automate, and data science fundamentals. Designed hands-on courses and workshops covering automation, 
-                analytics, and applied AI to help organizations upskill their workforce.</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <h4 className="font-semibold text-xl">Data Science Intern</h4>
-              <p className="text-gray-600 mt-2">Developed a Random Forest model to predict collision rates and identified key factors for road safety.</p>
+              <h4 className="font-semibold text-xl">Data Consultant & Technology Trainer</h4>
+              <p className="text-gray-600 mt-2">Advised organisations on data strategy, cloud platforms and analytics. Designed and delivered hands-on training in Python, Power Automate and data science.</p>
             </div>
           </div>
         </div>
       </section>
-
-            {/* Companies Section */}
-      <section id="companies" className="py-20 bg-white">
-        <div className="max-w-6xl mx-auto px-6 text-center">
-          <h3 className="text-3xl font-bold mb-12">Companies I’ve Worked With</h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8 items-center">
-            {/* Replace these logo file names with your own */}
-            <img src="/logos/company1.png" alt="Company 1" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company2.png" alt="Company 2" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company3.png" alt="Company 3" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company4.png" alt="Company 4" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company5.png" alt="Company 5" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company6.png" alt="Company 6" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company7.png" alt="Company 7" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company8.png" alt="Company 8" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-          </div>
-        </div>
-      </section>
-
 
       {/* Education Section */}
       <section id="education" className="py-20 max-w-5xl mx-auto px-6">
         <h3 className="text-3xl font-bold mb-6 text-center">Education</h3>
         <div className="space-y-6">
           <div className="bg-white rounded-2xl shadow p-6">
-            <h4 className="text-xl font-semibold">Master's Degree, Information Studies | Cum Laude</h4>
+            <h4 className="text-xl font-semibold">Master's Degree, Data Science | Cum Laude</h4>
             <p className="text-gray-600 mt-2">University of Amsterdam<br />Thesis: 'The effect of road artefacts on deer-vehicle collisions'</p>
           </div>
           <div className="bg-white rounded-2xl shadow p-6">
-            <h4 className="text-xl font-semibold">Bachelor's Degree, Business Administration</h4>
+            <h4 className="text-xl font-semibold">Bachelor's Degree, Management in the Digital Age</h4>
             <p className="text-gray-600 mt-2">University of Amsterdam<br />Thesis: 'Role and importance of renewable energy in China’s economy'<br />Minor in Data Science and Artificial Intelligence</p>
           </div>
         </div>
@@ -119,7 +124,7 @@ export default function App() {
       <section id="contact" className="py-20 max-w-4xl mx-auto px-6 text-center">
         <h3 className="text-3xl font-bold mb-6">Contact Me</h3>
         <p className="mb-8 text-lg text-gray-700">
-          Interested in collaborating or learning more about my work? Reach out anytime.
+          Looking for someone to lead your AI project, or want to exchange ideas about responsible AI? I’d be happy to hear from you.
         </p>
         <a
           href="mailto:godwinacheampong89@gmail.com"
