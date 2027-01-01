@@ -24,6 +24,11 @@ export default function App() {
           />
           <h2 className="text-4xl md:text-5xl font-extrabold mb-4">Godwin Acheampong</h2>
           <p className="text-xl md:text-2xl font-semibold mb-3">AI Project Lead & Engineer</p>
+          <ul className="flex flex-wrap justify-center gap-2 mb-5 text-sm md:text-base">
+            <li className="bg-white/15 rounded-full px-4 py-1">5+ years in data and AI</li>
+            <li className="bg-white/15 rounded-full px-4 py-1">Government, finance and energy</li>
+            <li className="bg-white/15 rounded-full px-4 py-1">RAG, AI agents and MLOps</li>
+          </ul>
           <p className="text-lg md:text-xl mb-8 leading-relaxed max-w-2xl mx-auto">
             I help organisations take AI from idea to responsible production.
           </p>
@@ -33,6 +38,24 @@ export default function App() {
           >
             Work With Me
           </a>
+        </div>
+      </section>
+
+      {/* Companies Section */}
+      <section id="companies" className="py-14 bg-white">
+        <div className="max-w-6xl mx-auto px-6 text-center">
+          <h3 className="text-3xl font-bold mb-10">Companies I’ve Worked With</h3>
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 items-center">
+            <img src="/logos/company1.png" alt="AFM (Autoriteit Financiële Markten)" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company2.png" alt="Provincie Noord-Holland" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company3.png" alt="Budget Thuis" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company4.png" alt="European Medicines Agency" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company5.png" alt="Hiiper" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company6.png" alt="Pong" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company7.png" alt="Algorithm Audit" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company8.png" alt="Encode" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
+            <img src="/logos/company9.png" alt="Gemeente 's-Hertogenbosch" className="h-12 mx-auto grayscale hover:grayscale-0 transition col-span-2 sm:col-span-1" />
+          </div>
         </div>
       </section>
 
@@ -81,26 +104,6 @@ export default function App() {
           </div>
         </div>
       </section>
-
-            {/* Companies Section */}
-      <section id="companies" className="py-20 bg-white">
-        <div className="max-w-6xl mx-auto px-6 text-center">
-          <h3 className="text-3xl font-bold mb-12">Companies I’ve Worked With</h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 items-center">
-            {/* Replace these logo file names with your own */}
-            <img src="/logos/company1.png" alt="Company 1" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company2.png" alt="Company 2" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company3.png" alt="Company 3" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company4.png" alt="Company 4" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company5.png" alt="Company 5" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company6.png" alt="Company 6" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company7.png" alt="Company 7" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company8.png" alt="Company 8" className="h-12 mx-auto grayscale hover:grayscale-0 transition" />
-            <img src="/logos/company9.png" alt="Gemeente 's-Hertogenbosch" className="h-12 mx-auto grayscale hover:grayscale-0 transition col-span-2 sm:col-span-1" />
-          </div>
-        </div>
-      </section>
-
 
       {/* Education Section */}
       <section id="education" className="py-20 max-w-5xl mx-auto px-6">
