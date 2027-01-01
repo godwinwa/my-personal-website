@@ -55,11 +55,11 @@ export default function App() {
           <h3 className="text-3xl font-bold mb-12 text-center">Experience</h3>
           <div className="grid gap-8 md:grid-cols-2">
             <div className="bg-white p-6 rounded-2xl shadow">
-              <h4 className="font-semibold text-xl">AI Project Lead / AI Engineer</h4>
+              <h4 className="font-semibold text-xl">AI Project Lead</h4>
               <p className="text-gray-600 mt-2">Leading AI projects from first idea to implementation. I develop RAG solutions that give employees reliable access to internal knowledge, and work with privacy, security and legal specialists on responsible use.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
-              <h4 className="font-semibold text-xl">AI Project Lead / AI Supervisor</h4>
+              <h4 className="font-semibold text-xl">AI Supervisor</h4>
               <p className="text-gray-600 mt-2">Coordinated AI initiatives and assessed AI applications for governance, privacy, security, transparency and reliability. Translated the EU AI Act into practical guidelines and risk controls, and advised senior stakeholders.</p>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow">
